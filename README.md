@@ -8,6 +8,27 @@ A batteries-included tmux configuration with vi keybindings, right-click context
 git clone https://github.com/cross-entropy-ai/tmux-config.git ~/.config/tmux
 ```
 
+### Have an agent install it for you
+
+Paste this prompt to Claude Code (or any coding agent):
+
+> Please install the tmux config from https://github.com/cross-entropy-ai/tmux-config by cloning it to `~/.config/tmux`. If `~/.config/tmux` or `~/.tmux.conf` already exists, back it up first. After installing, tell me how to reload my current tmux session.
+
+## Reload
+
+Inside a running tmux session, apply the new config without restarting:
+
+- **From a tmux pane:** press the prefix `Ctrl+a`, then `:`, then type:
+  ```
+  source ~/.config/tmux/tmux.conf
+  ```
+- **From any shell:**
+  ```bash
+  tmux source ~/.config/tmux/tmux.conf
+  ```
+
+If you're not already in a tmux session, just run `tmux` — the config loads automatically on start.
+
 ## Features
 
 - **Prefix: `Ctrl+a`**
