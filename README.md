@@ -18,10 +18,6 @@ Paste this prompt to Claude Code (or any coding agent):
 
 Inside a running tmux session, apply the new config without restarting:
 
-- **From a tmux pane:** press the prefix `Ctrl+a`, then `:`, then type:
-  ```
-  source ~/.config/tmux/tmux.conf
-  ```
 - **From any shell:**
   ```bash
   tmux source ~/.config/tmux/tmux.conf
